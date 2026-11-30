@@ -22,21 +22,10 @@ Looks genuinely film-grade (media/reel.webp).
 8. Film rendered frame by frame from the live code, drawn at 4K and scaled to 1080p (kills shimmer), sound rendered
    offline from the same frames.
 
-## What it means for the kit
-- Our refs have been Keyframes frames (another drawing). Their refs are REAL PHOTOS. Our standing gap is "looks
-  computer-made" (blind 3: hero greyed into clay). Real-photo targets with sampled colours answer exactly that.
-  LOOKUP.md (22 Nov) used real facts for proportions only, never sampled colour targets per shot.
-- Keyframes frames stay the ref for DIRECTION (what the frame shows, event size); real photos become the ref for
-  MATERIAL + LIGHT (sausage skin, glass, metal pads).
-- Process size: world-taste SKILL.md is ~2.3k words; our blind agents get a ~14k-word report + 131 rules. Theirs works
-  with a cheaper model. Worth testing a short process skill vs the long report.
-- 2-rounds-then-switch rule saves credits; adopt it.
-
 ## Limits
-- Needs WebGPU + NVIDIA GPU (built on RTX 4060; its capture tools refuse non-NVIDIA). Gaznil's Iris Xe can't run its
+- Needs WebGPU + NVIDIA GPU (built on RTX 4060; its capture tools refuse non-NVIDIA). A laptop with built-in graphics can't run its
   tools or real-time 3D at this level. Offline frame-by-frame on Iris Xe = untested.
 - world-taste says itself: "Not for 2D UI, charts or flat illustration." Use the method, not the 3D engine.
-- Photoreal 3D explainers = a possible new style later (separate track), not this kit's look now.
 
 ## Other uses (beyond explainers)
 - three.js websites (scroll sites, product pages): one shared atmosphere function, one sun, shadows tinted by sky,
