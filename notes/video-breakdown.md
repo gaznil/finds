@@ -2,6 +2,8 @@
 
 Hunt: ~25 skill repos + ~40 tool repos opened (READMEs, SKILL.md). Nothing installed or run yet. Licences from GitHub API unless marked (UNVERIFIED).
 
+**Result:** we built [reverse-edit](https://github.com/gaznil/reverse-edit) (MIT) from this hunt - it combines the measuring + method below; see its COMPARISON.md.
+
 ## Skills / methods (ranked)
 | # | Repo | Licence | Take |
 |---|---|---|---|
