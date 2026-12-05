@@ -9,3 +9,7 @@ still saved here, so no later chat pays to find it again. Public repo: github.co
 3. Dead ends go in the "Checked, not useful" table too, with the reason - that saves credits as much as a win.
 4. PUBLIC-SAFE ONLY: no client names, private paths, account ids, keys, personal details. Private detail stays in the
    project's own notes; this file just points to the idea.
+
+## packs/ (local only, never pushed)
+Full copies of third-party skill packs whose licences are unclear. Kept on the PC so nothing is lost; the
+lessons from them are in the public notes. Never commit this folder.
