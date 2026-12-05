@@ -373,3 +373,21 @@ zooms, SFX types, music genre and dB vs voice, b-roll/overlays/emojis/stickers, 
   recordings where quality matters. Meme packs fit comedy content only.
 - Pace: TOON ~1 new thing per second vs premium "fast then slow for longer". Fits: cartoon/story shorts vs launch films.
 - Captions: TOON yellow 1-3 words vs story-reel 2-line karaoke vs pynk word-by-word blur rise. Fits per format.
+
+## J. Named-effects breakdown reel (After Effects creator, "1 million views Oakley edit", 88 s)
+
+The lesson: pro editors work from a vocabulary of NAMED effects. He names each one as it plays and the list builds up
+on screen. Effects he used, in order (a product film for sunglasses, black/white/red):
+1. **Transform scale zoom** - the Transform effect's scale keyframed fast for a zoom-in, with motion blur on.
+2. **CC Ball Action** - the AE effect that breaks the picture into a grid of balls that scatter or explode (particle shatter).
+3. **Green screen + cube shape** - the product (glasses) keyed out and placed inside or as a 3D cube shape.
+4. **Invert effect** - the picture's colours flip to negative for one beat, used as the transition at the end of a shot.
+5. **Zoom into 1 frame (frame-hold zoom)** - freeze a single frame and push a fast zoom into it, for very fast-paced moments.
+6. **Shake transition** - a burst of camera shake across the cut (used several times).
+7. **Scale wipe** (his favourite) - one side of the picture stretches/scales across to wipe to the next shot. Used on
+   the text (OAKLEY wordmark) and on the outro.
+Look: black/white high-contrast footage with one red accent, a huge serif wordmark in red, fast pace.
+
+Format of the breakdown reel itself (reusable for our own breakdowns): talking head on top, the edit playing in a player
+window below, a growing "EFFECTS USED:" numbered list top-centre that adds a line as each effect is named, captions
+word-by-word with the current word in yellow. CTA: "comment a word, I'll send the effect list; full project link in bio".

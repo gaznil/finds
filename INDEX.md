@@ -4,6 +4,7 @@ Licence: ✅ MIT/Apache = may reuse with credit · 👀 = learn ideas only
 
 | Date | Find | What it is | Helps | Trigger words | Licence | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Named-effects breakdown reel (AE, Oakley edit) | 7 named AE effects: transform scale zoom, CC Ball Action, green screen + cube, invert, zoom into 1 frame, shake transition, scale wipe; plus the "effects used" breakdown reel format | flashy presets, Orbit, product edits, our own breakdown reels | named effects, flashy, scale wipe, invert, shake, After Effects | 👀 | creator-skills.md section J |
 | 2026-12-05 | TOON guide (hand-inked cartoon shorts in code) | Prompt + rules: fixed style, NEW cast/sets per video, 10 s test, pace numbers, ink polygons | explainers, faceless shorts, story reels, drawn animation | cartoon, ink, faceless, explainer, mass produced, variety | 👀 | creator-skills.md |
 | 2026-12-05 | motion-design skill (pynk.ai) | Code-built motion ads: storyboard gates, shape-morph cuts, never-reversing camera, EVENTS-synced sound | reels, launch/product films, app promos | motion design, transitions, morph, camera, sound sync | 👀 | creator-skills.md |
 | 2026-12-05 | Sam John UI Animation Style Bible | Exact Apple-feel numbers: springs, enter/exit ms, stagger, shadow, sound-at-settle | UI demos, websites, real-UI in videos | Apple motion, spring, stagger, micro-interaction, UI sound | 👀 | creator-skills.md |
