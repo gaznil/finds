@@ -4,7 +4,14 @@ Licence: ✅ MIT/Apache = may reuse with credit · 👀 = learn ideas only
 
 | Date | Find | What it is | Helps | Trigger words | Licence | Notes |
 |---|---|---|---|---|---|---|
-| 2026-12-05 | creator skill packs (motion-design by pynk.ai, humanscope, story-reel-animator, claude-story-audit) | Claude skill packs from creators: code-built motion ads with storyboard gates + beat-synced sound; anti-AI story structure; 2D story reels; winner/loser video audit | reels, motion kit, scripts, story reels | motion design, storyboard, transitions, morph, humanize script, story reel, audit | 👀 | lessons kept in the reel project's knowledge notes |
+| 2026-12-05 | TOON guide (hand-inked cartoon shorts in code) | Prompt + rules: fixed style, NEW cast/sets per video, 10 s test, pace numbers, ink polygons | explainers, faceless shorts, story reels, drawn animation | cartoon, ink, faceless, explainer, mass produced, variety | 👀 | creator-skills.md |
+| 2026-12-05 | motion-design skill (pynk.ai) | Code-built motion ads: storyboard gates, shape-morph cuts, never-reversing camera, EVENTS-synced sound | reels, launch/product films, app promos | motion design, transitions, morph, camera, sound sync | 👀 | creator-skills.md |
+| 2026-12-05 | Sam John UI Animation Style Bible | Exact Apple-feel numbers: springs, enter/exit ms, stagger, shadow, sound-at-settle | UI demos, websites, real-UI in videos | Apple motion, spring, stagger, micro-interaction, UI sound | 👀 | creator-skills.md |
+| 2026-12-05 | humanscope skill (StoryScope paper) | Removes AI story fingerprint by structure choices, not rewording | scripts, blogs, captions, client copy | humanize, sounds AI, script, story structure | 👀 | creator-skills.md |
+| 2026-12-05 | story-reel-animator | Warm 2D SVG story reels: story shape, 5 shot types, mood/grade table, QA list | regional story reels, faceless channels | story reel, nostalgic, 2D, kadha | 👀 | creator-skills.md |
+| 2026-12-05 | Kallaway Story Audit + hook/format PDFs | Winner-vs-loser audit (paid MCP); text-hook rules; short-form formats; curiosity/value | any social account, client Instagram | hook, text hook, format, audit, why it flopped | 👀 | creator-skills.md |
+| 2026-12-05 | video-prompt-builder (Seedance) | AI video prompt sheet; effects inventory + density map + energy arc | AI films, variety planning | Seedance, shot list, energy arc | 👀 | creator-skills.md |
+| 2026-12-05 | Balaraman Claude Video Editor guide | Beginner Claude+Whisper+HyperFrames reel pipeline | teaching/setup only | reel editing setup | 👀 | creator-skills.md |
 | 2026-11-30 | world-taste (github.com/StarKnightt/world-taste) | Art-direction skill for 3D worlds: declare block, real photos per shot, observations file with sampled colours, browser check + contact sheet, slop list, 2 rounds then switch | Any drawn/3D visual: explainers, Motion King, three.js sites, covers | 3D world, three.js scene, realism, critic loop, reference photos, looks fake | ✅ MIT | golden-line.md |
 | 2026-11-30 | The Golden Line (github.com/StarKnightt/golden-line) | Film-grade endless steam-train ride, three.js WebGPU, all in code (no images/models/audio), built by Claude Sonnet; frame-by-frame 4K->1080p film render + offline synth sound | 3D scroll sites, cinematic 3D promo shots, procedural sound | procedural world, WebGPU, cinematic camera, director mode, code-made sound | ✅ MIT | golden-line.md (needs NVIDIA GPU) |
 
@@ -12,4 +19,6 @@ Licence: ✅ MIT/Apache = may reuse with credit · 👀 = learn ideas only
 
 | Date | Thing | Why not |
 |---|---|---|
+| 2026-12-05 | "Sound Effects" link doc (meme/vine boom/glitch) | Meme and cheap transition sounds, no licence |
+| 2026-12-05 | Hancybox presets, Kumar ji guide, CLONE nicola, dark filter / branding / Canva prompt docs | AI image-gen selfie presets and prompt lists; no motion or reusable method |
 | 2026-12-05 | "Transition & Animations" SFX zip (48 files, 2023) | Meme/trailer sounds (booms, gun, blood hit, ding, camera flash, whooshes), no licence; breaks the premium real-sound rule |
