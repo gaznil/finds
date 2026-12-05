@@ -26,3 +26,4 @@ Licence: ✅ MIT/Apache = may reuse with credit · 👀 = learn ideas only
 | 2026-12-05 | "Sound Effects" link doc (meme/vine boom/glitch) | Meme and cheap transition sounds, no licence |
 | 2026-12-05 | Hancybox presets, Kumar ji guide, CLONE nicola, dark filter / branding / Canva prompt docs | AI image-gen selfie presets and prompt lists; no motion or reusable method |
 | 2026-12-05 | "Transition & Animations" SFX zip (48 files, 2023) | Meme/trailer sounds (booms, gun, blood hit, ding, camera flash, whooshes), no licence; breaks the premium real-sound rule |
+| Hallmark (github.com/Nutlope/hallmark) | MIT design skill for Claude Code/Codex: 50 themes, real photos, sloplint self-check, anti-AI-slop | gaznil-blog, any website, taste, phloemlearning | hallmark, website design skill, ai slop, themes |
