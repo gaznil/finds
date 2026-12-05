@@ -1,8 +1,7 @@
 # finds - every good thing research turns up, for any project
 
 Rule (Gaznil, 30 Nov 2026): when research for one project finds something good that the project can't use, it is
-still saved here, so no later chat pays to find it again. Will become a PUBLIC repo (`gaznil/finds`) - not yet;
-Claude reminds Gaznil until it is published.
+still saved here, so no later chat pays to find it again. Public repo: github.com/gaznil/finds.
 
 ## How to add a find
 1. One row in `INDEX.md` (newest on top): name, what it is, which projects/ideas it helps, trigger words, licence, date.
