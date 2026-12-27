@@ -23,3 +23,10 @@
 - OpenStreetMap (ODbL, credit needed) is the legal route. World Explorer (github.com/axieyangb/world-explorer, MIT) builds any place from it, with walking, driving and traffic. On Iris Xe at an Indian town: about 7 fps on foot, plain at street level.
 - Godot only, useless for three.js: Terrain3D, godot_voxel. Browser versions exist for Jolt (JoltPhysics.js), Recast (recast-navigation-js) and Effekseer. three.quarks = particles made for three.js.
 - gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0, 18k stars): 82 skills over 12 engines, only 3 for three.js + 1 browser playtest. Install a few, not all.
+
+## Multi-model workflow + visual terms (added 27 Dec 2026)
+- Full method: github.com/gaznil/average-sunday, docs/WORKFLOW.md and docs/LOOK.md. Equal leads, one graphics-chip user at a time, one finished corner before the rest, photo overlay check, bake static light.
+- "Say these 12 words" reels (jet, rally, pirate): the terms are real techniques. LOOK.md maps each to live play or film mode.
+- OpenAI "Building games with Astra": concept images first, named test scenes, state counters on window, Playwright.
+- ThreeNative on Iris Xe: its own notes give 25 ms GPU at 1080p medium in one kit. A second GPU job turned 58 ms into 158 ms.
+- Dead ends: Reddit blocks Firecrawl, Playwright (captcha) and Agent Reach without login. hyw007726/multi-agent-orchestrator-skill (MIT, 6 stars, quiet since May 2026) not needed.
