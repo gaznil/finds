@@ -17,3 +17,9 @@
 - Durable Objects free: 100,000 requests/day; 20 incoming WebSocket messages = 1 request; outgoing free.
 - Realtime voice: first 1,000 GB/month free, then $0.05/GB.
 - Netlify free: a well-known demo (kuro-hana) was offline for hitting usage limits.
+
+## Real places in a browser game (checked 27 Dec 2026)
+- Google Maps / 3D Tiles / Street View: terms forbid tracing, making models from it, storing it or using it offline (terms 3.2.3). Google's coverage table shows no Maps 3D for India; whether its 3D mesh covers a given Indian town was not confirmed.
+- OpenStreetMap (ODbL, credit needed) is the legal route. World Explorer (github.com/axieyangb/world-explorer, MIT) builds any place from it, with walking, driving and traffic. On Iris Xe at an Indian town: about 7 fps on foot, plain at street level.
+- Godot only, useless for three.js: Terrain3D, godot_voxel. Browser versions exist for Jolt (JoltPhysics.js), Recast (recast-navigation-js) and Effekseer. three.quarks = particles made for three.js.
+- gamedev-skills/awesome-gamedev-agent-skills (Apache-2.0, 18k stars): 82 skills over 12 engines, only 3 for three.js + 1 browser playtest. Install a few, not all.
